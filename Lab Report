@@ -1,0 +1,27 @@
+# Azure Identity & Access Control Portfolio Lab Report
+
+## Project summary
+
+This project demonstrates a small Azure environment for a fictional business and applies Microsoft Entra ID identities, groups, Azure resource hierarchy, and Azure RBAC access controls.
+
+The goal is to show that I understand how Azure resources are organized and how access should be granted using least-privilege, group-based permissions instead of giving broad access to individual users.
+
+## Microsoft Learn modules used
+
+- Understand Microsoft Entra ID  
+  https://learn.microsoft.com/en-us/training/modules/understand-azure-active-directory/
+- Create, configure, and manage identities  
+  https://learn.microsoft.com/en-us/training/modules/create-configure-manage-identities/
+- Describe the core architectural components of Azure  
+  https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/
+
+## Scenario
+
+A small business needs a secure Azure storage area for internal files. Different users should have different levels of access:
+
+- Cloud viewers can see Azure resources but cannot change them.
+- Storage readers can view and download blob files.
+- Storage contributors can upload and manage blob files.
+- Unassigned users should have no access.
+
+I validated access by checking the user’s effective permissions in Azure IAM, confirming group membership in Microsoft Entra ID, and signing in as the test user to verify allowed and denied actions.
